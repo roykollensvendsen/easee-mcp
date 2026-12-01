@@ -13,7 +13,7 @@ dynamic = ["version"]
 dependencies = [
     # Exact: the read-only test reads this version's source, so a new release
     # is taken deliberately, with that test run against it, never by drift.
-    "pyeasee==0.8.22",
+    "pyeasee==0.8.23",
     "mcp>=2.3",
 ]
 

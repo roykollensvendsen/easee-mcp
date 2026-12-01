@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -565,7 +565,7 @@ requires-dist = [
     { name = "jsonschema", marker = "extra == 'dev'", specifier = ">=4.18" },
     { name = "mcp", specifier = ">=2.3" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.11" },
-    { name = "pyeasee", specifier = "==0.8.22" },
+    { name = "pyeasee", specifier = "==0.8.23" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8" },
     { name = "pytest-cov", marker = "extra == 'dev'", specifier = ">=5" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.13" },
@@ -1504,15 +1504,15 @@ wheels = [
 
 [[package]]
 name = "pyeasee"
-version = "0.8.22"
+version = "0.8.23"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "pysignalr" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b1/4c/8cec16111641272277e3bb732b79e8c16d399481815ad3ada3eec5629bca/pyeasee-0.8.22.tar.gz", hash = "sha256:2a5ae7a1440428a0ca449da453031e42c1b4282fb65b2490803616886e57f008", size = 30339, upload-time = "2026-10-31T13:12:54.385Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/e8/36819137706f224e167ec57f6ccfbc9a32c566bf78fa4d6ea12e874ced33/pyeasee-0.8.23.tar.gz", hash = "sha256:3312c97a114e6750db305a6258ef6af7b3f43b6a065114aaa953fbf1801cee49", size = 30368, upload-time = "2026-11-14T23:37:40.837Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cf/d3/d16d8b18029b13145d44b29d3973705d41bb4413f2c5d44836295825c976/pyeasee-0.8.22-py3-none-any.whl", hash = "sha256:703fad7731722a9c9f72a5b2ff57514d6011f1793d58bf01978e1bc66e395471", size = 29117, upload-time = "2026-10-31T13:12:53.116Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/05/9a1fa6138c99679b1ef9d2d81fefc2764d5a18c816754024551eb08e89cd/pyeasee-0.8.23-py3-none-any.whl", hash = "sha256:159bc3d832baba22e664e299bfc8eea87d3c109b999b0ab0e8342fd2689054e3", size = 29102, upload-time = "2026-11-14T23:37:39.777Z" },
 ]
 
 [[package]]
